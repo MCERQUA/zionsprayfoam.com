@@ -67,6 +67,7 @@ export default function Footer() {
       <div className="border-t border-paper/10 py-6 px-4 text-center text-xs text-paper/50">
         © {new Date().getFullYear()} {SITE.name}. All rights reserved.
       </div>
+      <p className="pb-6 px-4 text-center text-xs text-paper/50">A Contractors Choice Agency brand</p>
     </footer>
   );
 }
