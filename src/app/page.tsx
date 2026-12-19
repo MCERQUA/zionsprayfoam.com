@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   title: "Spray Foam Insulation for St. George & the Zion National Park Region",
   description:
     "Zion Spray Foam installs residential and commercial spray foam insulation across Washington County and the Zion National Park gateway region. Call 844-967-5247.",
+  alternates: { canonical: "/" },
 };
 
 const SERVICE_ICONS: Record<string, typeof Layers> = {
