@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Menu, X, Phone, Mountain } from "lucide-react";
+import { Menu, X, Mountain } from "lucide-react";
 import { SITE, SERVICES } from "@/lib/site";
 
 const NAV = [
@@ -57,10 +57,6 @@ export default function Header() {
         </nav>
 
         <div className="hidden lg:flex items-center gap-4">
-          <a href={SITE.phoneHref} className="flex items-center gap-1.5 font-bold text-ink hover:text-canyon transition-colors">
-            <Phone size={16} className="text-canyon" />
-            {SITE.phone}
-          </a>
           <Link
             href="/get-a-quote/"
             className="rounded-full bg-canyon px-5 py-2.5 text-sm font-bold text-white hover:bg-canyonDark transition-colors"
@@ -101,13 +97,6 @@ export default function Header() {
               {item.label}
             </Link>
           ))}
-          <a
-            href={SITE.phoneHref}
-            className="flex items-center gap-1.5 px-3 py-2.5 font-bold text-ink"
-          >
-            <Phone size={16} className="text-canyon" />
-            {SITE.phone}
-          </a>
           <Link
             href="/get-a-quote/"
             className="block text-center rounded-full bg-canyon px-5 py-3 text-sm font-bold text-white mt-2"

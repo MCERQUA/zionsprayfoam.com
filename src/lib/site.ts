@@ -3,9 +3,6 @@ export const SITE = {
   shortName: "Zion Spray Foam",
   domain: "zionsprayfoam.com",
   url: "https://zionsprayfoam.com",
-  phone: "844-967-5247",
-  phoneHref: "tel:+18449675247",
-  email: "josh@contractorschoiceagency.com",
   address: {
     street: "12220 E Riggs Rd",
     city: "Chandler",
@@ -35,7 +32,7 @@ export const SERVICES: ServicePage[] = [
     h1: "Attic Spray Foam Insulation",
     metaTitle: "Attic Spray Foam Insulation | Zion Spray Foam",
     metaDescription:
-      "Attic spray foam insulation for St. George, Hurricane, and the Zion National Park region. Seal out desert heat and high-desert cold. Call 844-967-5247.",
+      "Attic spray foam insulation for St. George, Hurricane, and the Zion National Park region. Seal out desert heat and high-desert cold.",
     teaser: "Your attic is where the biggest energy losses happen — seal it right, once.",
   },
   {
@@ -44,7 +41,7 @@ export const SERVICES: ServicePage[] = [
     h1: "Crawl Space Spray Foam Insulation",
     metaTitle: "Crawl Space Spray Foam Insulation | Zion Spray Foam",
     metaDescription:
-      "Crawl space spray foam insulation for southwestern Utah homes. Stop moisture, drafts, and energy loss at the source. Call 844-967-5247.",
+      "Crawl space spray foam insulation for southwestern Utah homes. Stop moisture, drafts, and energy loss at the source.",
     teaser: "The crawl space nobody thinks about is often the source of drafts, moisture, and high bills.",
   },
   {
@@ -53,7 +50,7 @@ export const SERVICES: ServicePage[] = [
     h1: "Spray Foam Roof Insulation",
     metaTitle: "Spray Foam Roof Insulation | Zion Spray Foam",
     metaDescription:
-      "Spray foam roof insulation for residential and light-commercial buildings in southern Utah. Call 844-967-5247.",
+      "Spray foam roof insulation for residential and light-commercial buildings in southern Utah.",
     teaser: "A roof that's actually sealed — not just shingled — for extreme desert sun and winter swings.",
   },
   {
@@ -62,7 +59,7 @@ export const SERVICES: ServicePage[] = [
     h1: "Metal Building & Pole Barn Spray Foam Insulation",
     metaTitle: "Metal Building & Pole Barn Insulation | Zion Spray Foam",
     metaDescription:
-      "Spray foam insulation for metal buildings, pole barns, and agricultural shops across Washington County, UT. Call 844-967-5247.",
+      "Spray foam insulation for metal buildings, pole barns, and agricultural shops across Washington County, UT.",
     teaser: "Metal buildings amplify heat and cold — spray foam is the fix agricultural and shop owners actually need.",
   },
   {
@@ -71,7 +68,7 @@ export const SERVICES: ServicePage[] = [
     h1: "New Construction Spray Foam Insulation",
     metaTitle: "New Construction Spray Foam Insulation | Zion Spray Foam",
     metaDescription:
-      "Spray foam insulation for new home construction in St. George and the growing Washington County market. Call 844-967-5247.",
+      "Spray foam insulation for new home construction in St. George and the growing Washington County market.",
     teaser: "Build it right the first time — spray foam is easiest and most effective before the drywall goes up.",
   },
   {
@@ -80,7 +77,7 @@ export const SERVICES: ServicePage[] = [
     h1: "Spray Foam Insulation Removal & Repair",
     metaTitle: "Spray Foam Insulation Removal & Repair | Zion Spray Foam",
     metaDescription:
-      "Removal and repair of old, degraded, or improperly installed spray foam insulation in southern Utah. Call 844-967-5247.",
+      "Removal and repair of old, degraded, or improperly installed spray foam insulation in southern Utah.",
     teaser: "Old or failed insulation isn't just inefficient — it can be actively working against you.",
   },
 ];

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
 import JsonLd from "@/components/JsonLd";
 import ContactForm from "@/components/ContactForm";
 import { breadcrumbSchema } from "@/lib/schema";
@@ -8,7 +8,7 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact Zion Spray Foam",
-  description: "Questions about a spray foam insulation project in southern Utah? Contact Zion Spray Foam. Call 844-967-5247.",
+  description: "Questions about a spray foam insulation project in southern Utah? Contact Zion Spray Foam.",
 };
 
 export default function ContactPage() {
@@ -42,18 +42,6 @@ export default function ContactPage() {
           <div>
             <h2 className="font-head text-2xl font-bold text-ink mb-6">Direct Contact</h2>
             <div className="space-y-4 mb-8">
-              <a href={SITE.phoneHref} className="flex items-center gap-3 text-ink hover:text-canyon transition-colors">
-                <span className="flex items-center justify-center w-10 h-10 rounded-full bg-canyon/10 text-canyon shrink-0">
-                  <Phone size={18} />
-                </span>
-                <span className="font-semibold">{SITE.phone}</span>
-              </a>
-              <a href={`mailto:${SITE.email}`} className="flex items-center gap-3 text-ink hover:text-canyon transition-colors">
-                <span className="flex items-center justify-center w-10 h-10 rounded-full bg-canyon/10 text-canyon shrink-0">
-                  <Mail size={18} />
-                </span>
-                <span className="font-semibold">{SITE.email}</span>
-              </a>
               <div className="flex items-start gap-3 text-ink">
                 <span className="flex items-center justify-center w-10 h-10 rounded-full bg-canyon/10 text-canyon shrink-0">
                   <MapPin size={18} />

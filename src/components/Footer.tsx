@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone, Mail, MapPin, Mountain } from "lucide-react";
+import { MapPin, Mountain } from "lucide-react";
 import { SITE, SERVICES, BLOG_POSTS } from "@/lib/site";
 
 export default function Footer() {
@@ -16,12 +16,6 @@ export default function Footer() {
             gateway region of southwestern Utah.
           </p>
           <div className="space-y-2 text-sm">
-            <a href={SITE.phoneHref} className="flex items-center gap-2 hover:text-ochre transition-colors">
-              <Phone size={15} /> {SITE.phone}
-            </a>
-            <a href={`mailto:${SITE.email}`} className="flex items-center gap-2 hover:text-ochre transition-colors">
-              <Mail size={15} /> {SITE.email}
-            </a>
             <p className="flex items-start gap-2">
               <MapPin size={15} className="mt-0.5 shrink-0" />
               {SITE.address.street}, {SITE.address.city}, {SITE.address.state} {SITE.address.zip}

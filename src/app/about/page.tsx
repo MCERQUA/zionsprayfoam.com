@@ -8,7 +8,7 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About Zion Spray Foam",
-  description: "Residential and commercial spray foam insulation across the Zion National Park gateway region of southwestern Utah. Call 844-967-5247.",
+  description: "Residential and commercial spray foam insulation across the Zion National Park gateway region of southwestern Utah.",
 };
 
 export default function AboutPage() {
@@ -104,8 +104,7 @@ export default function AboutPage() {
               page for the full coverage picture, or just ask when you request a quote.
             </p>
             <p className="text-sm text-inkSoft">
-              Call <a href={SITE.phoneHref} className="text-canyon font-semibold">{SITE.phone}</a> or
-              email <a href={`mailto:${SITE.email}`} className="text-canyon font-semibold">{SITE.email}</a>.
+              Reach out through our contact page.
               <br />
               {SITE.name} — {SITE.address.street}, {SITE.address.city}, {SITE.address.state} {SITE.address.zip}
             </p>

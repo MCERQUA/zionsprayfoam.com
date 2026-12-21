@@ -7,7 +7,7 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Get a Free Quote | Zion Spray Foam",
-  description: "Request a spray foam insulation quote for your southern Utah property. Call 844-967-5247.",
+  description: "Request a spray foam insulation quote for your southern Utah property.",
 };
 
 const NEXT_STEPS = [

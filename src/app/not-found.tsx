@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { SITE } from "@/lib/site";
 
 export default function NotFound() {
   return (
@@ -8,9 +7,8 @@ export default function NotFound() {
         <p className="text-canyon font-head text-6xl font-bold mb-4">404</p>
         <h1 className="font-head text-2xl font-bold text-ink mb-4">Page Not Found</h1>
         <p className="text-inkSoft mb-8">
-          The page you&apos;re looking for doesn&apos;t exist. Try one of our services, or call{" "}
-          <a href={SITE.phoneHref} className="text-canyon font-semibold">{SITE.phone}</a> if you
-          need help.
+          The page you&apos;re looking for doesn&apos;t exist. Try one of our services, or reach
+          out through our contact page.
         </p>
         <Link
           href="/"

@@ -102,9 +102,7 @@ export default function PrivacyPage() {
             <h2 className="font-head text-lg font-bold text-ink mb-2">Contact Us</h2>
             <p className="text-sm text-inkSoft leading-relaxed">
               {SITE.name}<br />
-              {SITE.address.street}, {SITE.address.city}, {SITE.address.state} {SITE.address.zip}<br />
-              Phone: <a href={SITE.phoneHref} className="text-canyon">{SITE.phone}</a><br />
-              Email: <a href={`mailto:${SITE.email}`} className="text-canyon">{SITE.email}</a>
+              {SITE.address.street}, {SITE.address.city}, {SITE.address.state} {SITE.address.zip}
             </p>
           </div>
         </div>

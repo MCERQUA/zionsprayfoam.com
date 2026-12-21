@@ -2,19 +2,19 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  Phone, ArrowRight, Layers, Waves, CloudRain, Warehouse, Hammer, Wrench,
+  ArrowRight, Layers, Waves, CloudRain, Warehouse, Hammer, Wrench,
   ClipboardCheck, ShieldCheck, Sparkles, MapPin,
 } from "lucide-react";
 import JsonLd from "@/components/JsonLd";
 import FaqAccordion from "@/components/FaqAccordion";
 import TrustBar from "@/components/TrustBar";
 import { breadcrumbSchema } from "@/lib/schema";
-import { SITE, SERVICES, FAQS, SERVICE_AREAS } from "@/lib/site";
+import { SERVICES, FAQS, SERVICE_AREAS } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Spray Foam Insulation for St. George & the Zion National Park Region",
   description:
-    "Zion Spray Foam installs residential and commercial spray foam insulation across Washington County and the Zion National Park gateway region. Call 844-967-5247.",
+    "Zion Spray Foam installs residential and commercial spray foam insulation across Washington County and the Zion National Park gateway region.",
   alternates: { canonical: "/" },
 };
 
@@ -68,9 +68,6 @@ export default function HomePage() {
                   See Our Services
                 </a>
               </div>
-              <a href={SITE.phoneHref} className="mt-6 flex items-center gap-2 text-white font-bold text-lg hover:text-ochre transition-colors w-fit">
-                <Phone size={20} className="text-ochre" /> {SITE.phone}
-              </a>
             </div>
           </div>
         </div>
@@ -246,9 +243,6 @@ export default function HomePage() {
             <Link href="/get-a-quote/" className="rounded-full bg-canyon px-8 py-3.5 text-sm font-bold text-white hover:bg-canyonDark transition-colors">
               Get a Free Quote
             </Link>
-            <a href={SITE.phoneHref} className="flex items-center gap-2 rounded-full border border-paper/30 px-8 py-3.5 text-sm font-bold text-white hover:bg-white/10 transition-colors">
-              <Phone size={16} className="text-ochre" /> {SITE.phone}
-            </a>
           </div>
         </div>
       </section>

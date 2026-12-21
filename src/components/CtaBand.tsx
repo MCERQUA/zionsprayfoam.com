@@ -1,6 +1,4 @@
 import Link from "next/link";
-import { Phone } from "lucide-react";
-import { SITE } from "@/lib/site";
 
 export default function CtaBand({
   heading = "Ready to Get Your Free Quote?",
@@ -21,12 +19,6 @@ export default function CtaBand({
           >
             Get a Free Quote
           </Link>
-          <a
-            href={SITE.phoneHref}
-            className="flex items-center gap-2 rounded-full border border-paper/30 px-8 py-3.5 text-sm font-bold text-white hover:bg-white/10 transition-colors"
-          >
-            <Phone size={16} className="text-ochre" /> {SITE.phone}
-          </a>
         </div>
       </div>
     </section>

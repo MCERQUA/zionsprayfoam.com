@@ -31,7 +31,7 @@ A generic price-per-square-foot number, published without context, tends to eith
 
 The fastest way to get a real number is to have some basics ready when you reach out: your property type, which space needs insulation, rough square footage if you know it, and whether you're dealing with new construction, a standard retrofit, or a removal/repair situation. You don't need every detail nailed down — even a rough description gets you a meaningful estimate, and we'll refine it from there.
 
-Ready to get a real number for your project? **[Get a Free Quote](/get-a-quote/)** or call 844-967-5247. Curious about the material itself first? See our [open-cell vs. closed-cell guide](/blog/open-cell-vs-closed-cell/).`,
+Ready to get a real number for your project? **[Get a Free Quote](/get-a-quote/)**. Curious about the material itself first? See our [open-cell vs. closed-cell guide](/blog/open-cell-vs-closed-cell/).`,
 
   "open-cell-vs-closed-cell": `## Two Products, Not One "Spray Foam"
 
@@ -65,7 +65,7 @@ We match foam type to application, not the other way around. Attics typically ca
 
 Neither product is universally "better" — they're built for different jobs. Closed-cell wins on R-value per inch, moisture resistance, and structural contribution; open-cell wins on cost, coverage efficiency, and sound dampening. The right call depends on what your specific space actually needs.
 
-Not sure which one fits your project? **[Get a Free Quote](/get-a-quote/)** and we'll walk through it, or call 844-967-5247. Working on a specific application already? See [Attic Insulation](/attic-insulation/) or [Metal Building & Pole Barn Insulation](/metal-building-insulation/).`,
+Not sure which one fits your project? **[Get a Free Quote](/get-a-quote/)** and we'll walk through it. Working on a specific application already? See [Attic Insulation](/attic-insulation/) or [Metal Building & Pole Barn Insulation](/metal-building-insulation/).`,
 
   "does-spray-foam-lower-home-value": `## Where This Question Comes From
 
@@ -107,7 +107,7 @@ If you're selling a home with spray foam insulation, being able to say when it w
 
 Spray foam insulation, installed correctly, is broadly recognized as a value-adding upgrade, not a liability. The "lowers home value" concern is real, but it's a proxy for poor installation, not a property of the material itself — which is exactly why choosing an experienced installer who assesses your specific space before recommending a product matters as much as the material choice itself.
 
-Want insulation installed the right way from the start? **[Get a Free Quote](/get-a-quote/)** or call 844-967-5247. Considering a roofline or conditioned-attic project? See our [Spray Foam Roofing](/spray-foam-roofing/) page for what proper unvented-assembly installation involves.`,
+Want insulation installed the right way from the start? **[Get a Free Quote](/get-a-quote/)**. Considering a roofline or conditioned-attic project? See our [Spray Foam Roofing](/spray-foam-roofing/) page for what proper unvented-assembly installation involves.`,
 
   "spray-foam-for-southern-utah-climate": `## A Climate That Asks More of Insulation Than Most
 
@@ -149,5 +149,5 @@ In practical terms: a properly insulated home in this climate should hold a more
 
 Southern Utah's climate genuinely rewards insulation that does more than one job — spray foam's combined air-sealing and thermal performance is well-matched to a region that swings between extreme summer heat, real winter cold, wind-driven dust, and monsoon-season storm stress, all within the same year.
 
-Curious how this applies to your specific property? **[Get a Free Quote](/get-a-quote/)** or call 844-967-5247. Want the full service picture first? See our [Attic Insulation](/attic-insulation/) or [Metal Building & Pole Barn Insulation](/metal-building-insulation/) pages.`,
+Curious how this applies to your specific property? **[Get a Free Quote](/get-a-quote/)**. Want the full service picture first? See our [Attic Insulation](/attic-insulation/) or [Metal Building & Pole Barn Insulation](/metal-building-insulation/) pages.`,
 };

@@ -2,7 +2,6 @@
 
 import { useState, FormEvent } from "react";
 import AeoFields from "./AeoFields";
-import { SITE } from "@/lib/site";
 
 function encode(data: Record<string, string>) {
   return Object.keys(data)
@@ -47,8 +46,7 @@ export default function ContactForm() {
       <div className="rounded-2xl bg-paperRaised border border-canyon/20 p-8 text-center">
         <p className="font-head text-xl font-bold text-ink mb-2">Message sent.</p>
         <p className="text-inkSoft text-sm">
-          Thanks for reaching out — we&apos;ll get back to you shortly. For anything urgent, call{" "}
-          <a href={SITE.phoneHref} className="text-canyon font-semibold">{SITE.phone}</a>.
+          Thanks for reaching out — we&apos;ll get back to you shortly.
         </p>
       </div>
     );
@@ -114,8 +112,7 @@ export default function ContactForm() {
 
       {status === "error" && (
         <p className="text-sm text-canyonDark">
-          Something went wrong. Please call{" "}
-          <a href={SITE.phoneHref} className="underline">{SITE.phone}</a> instead.
+          Something went wrong. Please try again.
         </p>
       )}
 

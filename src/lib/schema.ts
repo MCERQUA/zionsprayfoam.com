@@ -6,8 +6,6 @@ export function organizationSchema() {
     "@type": "LocalBusiness",
     name: SITE.name,
     url: SITE.url,
-    telephone: SITE.phoneHref.replace("tel:", ""),
-    email: SITE.email,
     address: {
       "@type": "PostalAddress",
       streetAddress: SITE.address.street,

@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     template: "%s",
   },
   description:
-    "Residential and commercial spray foam insulation for St. George, Hurricane, and the Zion National Park region of southwestern Utah. Call 844-967-5247.",
+    "Residential and commercial spray foam insulation for St. George, Hurricane, and the Zion National Park region of southwestern Utah.",
   openGraph: {
     type: "website",
     siteName: SITE.name,
